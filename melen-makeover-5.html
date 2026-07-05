@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#B85C66" />
+<title>Melen Makeover | Bridal Makeup Artist in Coimbatore</title>
+<meta name="description" content="Melen Makeover — Premier bridal makeup artist in Coimbatore. Bridal, Reception, Engagement, HD & Airbrush makeup, hairstyling, saree draping and rental jewellery. Since 2018. Book on WhatsApp." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ivory: "#FAF8F5",
+        charcoal: "#2A1B18",
+        rose: "#B85C66",
+        roseDark: "#9A4750",
+        gold: "#D4AF37",
+        blush: "#F3E4E0",
+        borderWarm: "#E7DCD3",
+      },
+      fontFamily: {
+        display: ["'Cormorant Garamond'", "serif"],
+        sans: ["'Outfit'", "sans-serif"],
+      },
+    },
+  },
+};
+</script>
+
+<style>
+  html, body { margin: 0; background-color: #FAF8F5; color: #2A1B18; font-family: 'Outfit', sans-serif; -webkit-font-smoothing: antialiased; }
+  ::selection { background: #B85C66; color: #FAF8F5; }
+  .font-display { font-family: 'Cormorant Garamond', serif; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .marquee-track { animation: marquee 40s linear infinite; }
+  .fade-up { animation: fadeUp .8s ease both; }
+  @keyframes fadeUp { from { opacity:0; transform: translateY(16px);} to { opacity:1; transform: translateY(0);} }
+  .accordion-content { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+  .accordion-item.open .accordion-content { max-height: 400px; }
+  .accordion-item.open .chev { transform: rotate(90deg); }
+  .chev { transition: transform .25s ease; }
+</style>
+</head>
+
+<body class="font-sans">
+
+<!-- HEADER -->
+<header id="site-header" class="sticky top-0 z-50 backdrop-blur-xl bg-ivory/85 border-b border-borderWarm">
+  <div class="mx-auto max-w-7xl px-6 md:px-10 lg:px-16 h-20 flex items-center justify-between">
+    <a href="#top" class="flex items-baseline gap-2">
+      <span class="font-display text-2xl md:text-[26px] font-medium tracking-tight text-charcoal">Melen</span>
+      <span class="font-display italic text-rose text-xl">Makeover</span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-9">
+      <button data-nav="about" class="nav-link text-[11px] tracking-[0.24em] uppercase font-medium text-charcoal/75 hover:text-rose transition-colors">About</button>
+      <button data-nav="services" class="nav-link text-[11px] tracking-[0.24em] uppercase font-medium text-charcoal/75 hover:text-rose transition-colors">Services</button>
+      <button data-nav="portfolio" class="nav-link text-[11px] tracking-[0.24em] uppercase font-medium text-charcoal/75 hover:text-rose transition-colors">Portfolio</button>
+      <button data-nav="pricing" class="nav-link text-[11px] tracking-[0.24em] uppercase font-medium text-charcoal/75 hover:text-rose transition-colors">Pricing</button>
+      <button data-nav="reviews" class="nav-link text-[11px] tracking-[0.24em] uppercase font-medium text-charcoal/75 hover:text-rose transition-colors">Reviews</button>
+      <button data-nav="book" class="nav-link text-[11px] tracking-[0.24em] uppercase font-medium text-charcoal/75 hover:text-rose transition-colors">Book</button>
+      <button data-nav="contact" class="nav-link text-[11px] tracking-[0.24em] uppercase font-medium text-charcoal/75 hover:text-rose transition-colors">Contact</button>
+    </nav>
+
+    <div class="hidden lg:flex items-center gap-3">
+      <a href="tel:+919567760606" class="text-[11px] tracking-[0.22em] uppercase text-charcoal/70 hover:text-rose flex items-center gap-2">
+        📞 +91 95677 60606
+      </a>
+      <button data-nav="book" class="nav-link bg-rose text-white hover:bg-roseDark px-6 py-3 text-[11px] tracking-[0.22em] uppercase font-medium transition-colors">Book Now</button>
+    </div>
+
+    <button id="mobile-menu-toggle" class="lg:hidden text-charcoal p-2" aria-label="Menu">☰</button>
+  </div>
+
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-borderWarm bg-ivory/95 backdrop-blur-xl">
+    <div class="px-6 py-6 flex flex-col gap-4">
+      <button data-nav="about" class="nav-link text-left text-sm tracking-[0.22em] uppercase text-charcoal/80 hover:text-rose py-1">About</button>
+      <button data-nav="services" class="nav-link text-left text-sm tracking-[0.22em] uppercase text-charcoal/80 hover:text-rose py-1">Services</button>
+      <button data-nav="portfolio" class="nav-link text-left text-sm tracking-[0.22em] uppercase text-charcoal/80 hover:text-rose py-1">Portfolio</button>
+      <button data-nav="pricing" class="nav-link text-left text-sm tracking-[0.22em] uppercase text-charcoal/80 hover:text-rose py-1">Pricing</button>
+      <button data-nav="reviews" class="nav-link text-left text-sm tracking-[0.22em] uppercase text-charcoal/80 hover:text-rose py-1">Reviews</button>
+      <button data-nav="book" class="nav-link text-left text-sm tracking-[0.22em] uppercase text-charcoal/80 hover:text-rose py-1">Book</button>
+      <button data-nav="contact" class="nav-link text-left text-sm tracking-[0.22em] uppercase text-charcoal/80 hover:text-rose py-1">Contact</button>
+      <a href="tel:+919567760606" class="text-sm text-charcoal/70 pt-2 border-t border-borderWarm flex items-center gap-2">📞 +91 95677 60606</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section id="top" class="relative overflow-hidden bg-ivory">
+  <div class="mx-auto max-w-7xl px-6 md:px-10 lg:px-16 pt-16 pb-24 md:pt-24 md:pb-32 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+    <div class="lg:col-span-6 fade-up">
+      <div class="text-[11px] tracking-[0.28em] uppercase font-semibold text-rose flex items-center gap-3">
+        <span class="w-8 h-px bg-rose/60"></span> Bridal Makeup Artist · Coimbatore
+      </div>
+      <h1 class="mt-8 font-display text-5xl sm:text-6xl md:text-7xl lg:text-[84px] font-light tracking-[-0.02em] text-charcoal leading-[0.95]">
+        Timeless bridal<br /><span class="italic text-rose">artistry</span>, crafted<br />for your forever.
+      </h1>
+      <p class="mt-8 text-base md:text-lg text-charcoal/70 max-w-lg leading-relaxed">
+        A boutique bridal studio in Coimbatore. Signature HD & airbrush makeup, couture hair, saree draping, and curated rental jewellery — all under one roof, since 2018.
+      </p>
+
+      <div class="mt-10 flex flex-wrap items-center gap-4">
+        <button data-nav="book" class="nav-link group bg-rose text-white hover:bg-roseDark px-8 py-4 text-[12px] tracking-[0.24em] uppercase font-medium transition-all flex items-center gap-3">
+          Book Appointment <span class="group-hover:rotate-45 transition-transform">↗</span>
+        </button>
+        <a id="hero-whatsapp" href="#" target="_blank" rel="noreferrer" class="bg-transparent border border-rose text-rose hover:bg-rose hover:text-white px-8 py-4 text-[12px] tracking-[0.24em] uppercase font-medium transition-all flex items-center gap-3">
+          💬 WhatsApp Us
+        </a>
+      </div>
+
+      <div class="mt-12 flex flex-wrap items-center gap-x-10 gap-y-4 text-charcoal/70">
+        <div class="flex items-center gap-2"><span class="font-display text-4xl text-rose">7+</span><span class="text-xs tracking-widest uppercase">Years Experience</span></div>
+        <div class="w-px h-8 bg-borderWarm hidden sm:block"></div>
+        <div class="flex items-center gap-2"><span class="font-display text-4xl text-rose">500+</span><span class="text-xs tracking-widest uppercase">Happy Brides</span></div>
+        <div class="w-px h-8 bg-borderWarm hidden sm:block"></div>
+        <div class="flex items-center gap-2 text-gold">★★★★★ <span class="text-xs tracking-widest uppercase text-charcoal/70 ml-2">Google Rated</span></div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-6 relative">
+      <div class="relative aspect-[4/5] w-full overflow-hidden">
+        <img src="https://images.pexels.com/photos/29370687/pexels-photo-29370687.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Elegant Indian bride styled by Melen Makeover, Coimbatore" class="w-full h-full object-cover" />
+        <div class="absolute -bottom-6 -left-6 hidden md:block bg-ivory border border-borderWarm p-6 max-w-[220px]">
+          <div class="text-[10px] tracking-[0.3em] uppercase text-rose mb-2">Since 2018</div>
+          <div class="font-display text-xl leading-snug text-charcoal">Coimbatore's trusted bridal studio</div>
+        </div>
+        <div class="absolute -top-6 -right-6 hidden md:flex bg-charcoal text-ivory px-5 py-4 items-center gap-3">
+          <span class="text-gold">✦</span><span class="text-[11px] tracking-[0.24em] uppercase">HD · Airbrush</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="border-y border-borderWarm bg-blush/40 overflow-hidden">
+    <div class="marquee-track flex whitespace-nowrap py-4 gap-16 text-rose/80 font-display italic text-xl">
+      <div class="flex gap-16 shrink-0">
+        <span class="flex items-center gap-16">Bridal Makeup <span class="text-gold">✦</span></span>
+        <span class="flex items-center gap-16">HD & Airbrush <span class="text-gold">✦</span></span>
+        <span class="flex items-center gap-16">Reception Glam <span class="text-gold">✦</span></span>
+        <span class="flex items-center gap-16">Saree Draping <span class="text-gold">✦</span></span>
+        <span class="flex items-center gap-16">Rental Jewellery <span class="text-gold">✦</span></span>
+        <span class="flex items-center gap-16">Since 2018 <span class="text-gold">✦</span></span>
+        <span class="flex items-center gap-16">Coimbatore <span class="text-gold">✦</span></span>
+      </div>
+      <div class="flex gap-16 shrink-0">
+        <span class="flex items-center gap-16">Bridal Makeup <span class="text-gold">✦</span></span>
+        <span class="flex items-center gap-16">HD & Airbrush <span class="text-gold">✦</span></span>
+        <span class="flex items-center gap-16">Reception Glam <span class="text-gold">✦</span></span>
+        <span class="flex items-center gap-16">Saree Draping <span class="text-gold">✦</span></span>
+        <span class="flex items-center gap-16">Rental Jewellery <span class="text-gold">✦</span></span>
+        <span class="flex items-center gap-16">Since 2018 <span class="text-gold">✦</span></span>
+        <span class="flex items-center gap-16">Coimbatore <span class="text-gold">✦</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="relative py-24 md:py-32 bg-ivory">
+  <div class="mx-auto max-w-7xl px-6 md:px-10 lg:px-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-5 relative">
+      <div class="aspect-[4/5] overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1636023730877-233b9237d4ec?w=1000&q=80" alt="Melen Makeover artist at work in Coimbatore studio" class="w-full h-full object-cover" />
+      </div>
+      <div class="absolute -top-8 -right-4 md:-right-10 font-display italic text-[100px] md:text-[160px] leading-none text-rose/15 select-none pointer-events-none">2018</div>
+    </div>
+
+    <div class="lg:col-span-7 lg:pl-8">
+      <div class="text-[11px] tracking-[0.28em] uppercase font-semibold text-rose flex items-center gap-3">
+        <span class="w-8 h-px bg-rose/60"></span> About the Artist
+      </div>
+      <h2 class="mt-6 font-display text-4xl sm:text-5xl md:text-6xl tracking-tight font-light text-charcoal leading-[1.05]">
+        Where tradition meets a <em class="italic text-rose">modern hand</em>.
+      </h2>
+      <p class="mt-6 text-base md:text-lg text-charcoal/70 leading-relaxed max-w-2xl">
+        Melen Makeover began in 2018 with a single belief — that every bride deserves to look like the truest version of herself. Rooted in Coimbatore, our boutique studio blends South Indian bridal heritage with contemporary technique — HD, airbrush, couture hair and hand-picked jewellery — for looks that photograph beautifully and hold through every ceremony.
+      </p>
+
+      <div class="mt-10 grid grid-cols-2 gap-6 max-w-lg">
+        <div class="border-t border-borderWarm pt-4"><div class="text-[11px] tracking-[0.22em] uppercase text-rose">Studio</div><div class="mt-2 font-display text-xl text-charcoal">Coimbatore</div><div class="text-sm text-charcoal/60">Private appointments</div></div>
+        <div class="border-t border-borderWarm pt-4"><div class="text-[11px] tracking-[0.22em] uppercase text-rose">Speciality</div><div class="mt-2 font-display text-xl text-charcoal">Bridal</div><div class="text-sm text-charcoal/60">HD · Airbrush · Hair</div></div>
+        <div class="border-t border-borderWarm pt-4"><div class="text-[11px] tracking-[0.22em] uppercase text-rose">Booking</div><div class="mt-2 font-display text-xl text-charcoal">By Appointment</div><div class="text-sm text-charcoal/60">WhatsApp preferred</div></div>
+        <div class="border-t border-borderWarm pt-4"><div class="text-[11px] tracking-[0.22em] uppercase text-rose">Travel</div><div class="mt-2 font-display text-xl text-charcoal">Pan-India</div><div class="text-sm text-charcoal/60">Destination-ready</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="relative py-24 md:py-32 bg-blush/40 border-y border-borderWarm">
+  <div class="mx-auto max-w-7xl px-6 md:px-10 lg:px-16">
+    <div class="text-[11px] tracking-[0.28em] uppercase font-semibold text-rose flex items-center gap-3">
+      <span class="w-8 h-px bg-rose/60"></span> What we offer
+    </div>
+    <h2 class="mt-6 font-display text-4xl sm:text-5xl md:text-6xl tracking-tight font-light text-charcoal leading-[1.05] max-w-3xl">
+      A complete <em class="italic text-rose">bridal atelier</em>.
+    </h2>
+    <p class="mt-6 text-base md:text-lg text-charcoal/70 leading-relaxed max-w-2xl">
+      From your first trial to the last ceremony, every service is designed to work together — makeup, hair, drape and jewellery, curated as one look.
+    </p>
+
+    <div id="services-grid" class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3"></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="relative py-24 md:py-32 bg-ivory">
+  <div class="mx-auto max-w-7xl px-6 md:px-10 lg:px-16">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+      <div class="max-w-3xl">
+        <div class="text-[11px] tracking-[0.28em] uppercase font-semibold text-rose flex items-center gap-3"><span class="w-8 h-px bg-rose/60"></span> Portfolio</div>
+        <h2 class="mt-6 font-display text-4xl sm:text-5xl md:text-6xl tracking-tight font-light text-charcoal leading-[1.05]">Every bride, a <em class="italic text-rose">signature</em>.</h2>
+        <p class="mt-6 text-base md:text-lg text-charcoal/70 leading-relaxed max-w-2xl">A glimpse into our recent work — bridal, reception, and editorial. Follow along on Instagram for weekly updates.</p>
+      </div>
+      <a href="https://instagram.com/melen_makeover" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 text-rose hover:text-roseDark text-[11px] tracking-[0.24em] uppercase font-medium whitespace-nowrap">@melen_makeover ↗</a>
+    </div>
+
+    <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+      <a href="https://instagram.com/melen_makeover" target="_blank" rel="noreferrer" class="group relative overflow-hidden md:col-span-2 md:row-span-2">
+        <img src="https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=900&q=80" alt="Traditional South Indian Bride" class="w-full h-full object-cover aspect-[3/4] transition-transform duration-700 group-hover:scale-105" />
+        <div class="absolute inset-0 bg-gradient-to-t from-charcoal/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+        <div class="absolute bottom-4 left-4 right-4 text-ivory opacity-0 group-hover:opacity-100 transition-all"><div class="text-[10px] tracking-[0.24em] uppercase text-gold">View on Instagram</div><div class="font-display text-lg">Traditional South Indian Bride</div></div>
+      </a>
+      <a href="https://instagram.com/melen_makeover" target="_blank" rel="noreferrer" class="group relative overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1600685890506-593fdf55949b?w=900&q=80" alt="Reception Glam" class="w-full h-full object-cover aspect-[3/4] transition-transform duration-700 group-hover:scale-105" />
+        <div class="absolute inset-0 bg-gradient-to-t from-charcoal/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+        <div class="absolute bottom-4 left-4 right-4 text-ivory opacity-0 group-hover:opacity-100 transition-all"><div class="text-[10px] tracking-[0.24em] uppercase text-gold">View on Instagram</div><div class="font-display text-lg">Reception Glam</div></div>
+      </a>
+      <a href="https://instagram.com/melen_makeover" target="_blank" rel="noreferrer" class="group relative overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1587271315307-eaebc181c749?w=900&q=80" alt="Engagement Radiance" class="w-full h-full object-cover aspect-[3/4] transition-transform duration-700 group-hover:scale-105" />
+        <div class="absolute inset-0 bg-gradient-to-t from-charcoal/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+        <div class="absolute bottom-4 left-4 right-4 text-ivory opacity-0 group-hover:opacity-100 transition-all"><div class="text-[10px] tracking-[0.24em] uppercase text-gold">View on Instagram</div><div class="font-display text-lg">Engagement Radiance</div></div>
+      </a>
+      <a href="https://instagram.com/melen_makeover" target="_blank" rel="noreferrer" class="group relative overflow-hidden row-span-2">
+        <img src="https://images.pexels.com/photos/29516468/pexels-photo-29516468.jpeg?w=900" alt="Muhurtham Look" class="w-full h-full object-cover aspect-[3/4] transition-transform duration-700 group-hover:scale-105" />
+        <div class="absolute inset-0 bg-gradient-to-t from-charcoal/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+        <div class="absolute bottom-4 left-4 right-4 text-ivory opacity-0 group-hover:opacity-100 transition-all"><div class="text-[10px] tracking-[0.24em] uppercase text-gold">View on Instagram</div><div class="font-display text-lg">Muhurtham Look</div></div>
+      </a>
+      <a href="https://instagram.com/melen_makeover" target="_blank" rel="noreferrer" class="group relative overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?w=900&q=80" alt="Curated Jewellery" class="w-full h-full object-cover aspect-[3/4] transition-transform duration-700 group-hover:scale-105" />
+        <div class="absolute inset-0 bg-gradient-to-t from-charcoal/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+        <div class="absolute bottom-4 left-4 right-4 text-ivory opacity-0 group-hover:opacity-100 transition-all"><div class="text-[10px] tracking-[0.24em] uppercase text-gold">View on Instagram</div><div class="font-display text-lg">Curated Jewellery</div></div>
+      </a>
+      <a href="https://instagram.com/melen_makeover" target="_blank" rel="noreferrer" class="group relative overflow-hidden">
+        <img src="https://images.pexels.com/photos/29370687/pexels-photo-29370687.jpeg?w=900" alt="Editorial Bridal" class="w-full h-full object-cover aspect-[3/4] transition-transform duration-700 group-hover:scale-105" />
+        <div class="absolute inset-0 bg-gradient-to-t from-charcoal/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+        <div class="absolute bottom-4 left-4 right-4 text-ivory opacity-0 group-hover:opacity-100 transition-all"><div class="text-[10px] tracking-[0.24em] uppercase text-gold">View on Instagram</div><div class="font-display text-lg">Editorial Bridal</div></div>
+      </a>
+    </div>
+
+    <div class="mt-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-5">
+        <div class="text-[11px] tracking-[0.28em] uppercase font-semibold text-rose flex items-center gap-3"><span class="w-8 h-px bg-rose/60"></span> Watch our story</div>
+        <h3 class="mt-6 font-display text-3xl md:text-4xl text-charcoal leading-tight">Behind the veil — a <em class="italic text-rose">Melen bride</em> in motion.</h3>
+        <p class="mt-4 text-charcoal/70">Step inside the studio and see how a Melen bridal look comes together.</p>
+      </div>
+      <div class="lg:col-span-7">
+        <a href="https://www.youtube.com/@melenforwomen4687" target="_blank" rel="noreferrer" class="group relative block aspect-video w-full border border-borderWarm overflow-hidden bg-charcoal">
+          <img src="https://images.pexels.com/photos/29370687/pexels-photo-29370687.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Melen Makeover YouTube channel" class="w-full h-full object-cover opacity-80 group-hover:opacity-60 transition-opacity" />
+          <div class="absolute inset-0 flex items-center justify-center">
+            <div class="w-16 h-16 md:w-20 md:h-20 rounded-full bg-ivory/90 flex items-center justify-center group-hover:scale-110 transition-transform">
+              <span class="text-rose text-2xl md:text-3xl ml-1">▶</span>
+            </div>
+          </div>
+          <div class="absolute bottom-4 left-4 right-4 text-ivory">
+            <div class="text-[10px] tracking-[0.24em] uppercase text-gold">Watch on YouTube</div>
+            <div class="font-display text-lg">Melen Makeover — Bridal Reels</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="relative py-24 md:py-32 bg-charcoal text-ivory">
+  <div class="mx-auto max-w-7xl px-6 md:px-10 lg:px-16">
+    <div class="max-w-3xl">
+      <div class="text-[11px] tracking-[0.28em] uppercase font-semibold text-gold flex items-center gap-3"><span class="w-8 h-px bg-gold/60"></span> Investment</div>
+      <h2 class="mt-6 font-display text-4xl sm:text-5xl md:text-6xl tracking-tight font-light leading-[1.05]">Transparent packages, <em class="italic text-gold">crafted around you</em>.</h2>
+      <p class="mt-6 text-ivory/70 max-w-2xl">Every wedding is different. These are our starting points — final quotes are shared on WhatsApp after understanding your dates, ceremonies, and location.</p>
+    </div>
+
+    <div id="pricing-grid" class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="relative py-24 md:py-32 bg-ivory">
+  <div class="mx-auto max-w-7xl px-6 md:px-10 lg:px-16">
+    <div class="max-w-3xl">
+      <div class="text-[11px] tracking-[0.28em] uppercase font-semibold text-rose flex items-center gap-3"><span class="w-8 h-px bg-rose/60"></span> Kind Words</div>
+      <h2 class="mt-6 font-display text-4xl sm:text-5xl md:text-6xl tracking-tight font-light text-charcoal leading-[1.05]">Loved by <em class="italic text-rose">Melen brides</em>.</h2>
+      <p class="mt-6 text-base md:text-lg text-charcoal/70 leading-relaxed max-w-2xl">Real notes from real weddings. More on our Google page.</p>
+    </div>
+
+    <div id="reviews-grid" class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8"></div>
+
+    <div class="mt-12 flex justify-center">
+      <a href="https://www.google.com/search?q=Melen+Makeover+Coimbatore" target="_blank" rel="noreferrer" class="bg-transparent border border-rose text-rose hover:bg-rose hover:text-white px-8 py-4 text-[12px] tracking-[0.24em] uppercase font-medium transition-all flex items-center gap-3">
+        Read on Google ↗
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="book" class="relative py-24 md:py-32 bg-blush/50">
+  <div class="mx-auto max-w-7xl px-6 md:px-10 lg:px-16 grid grid-cols-1 lg:grid-cols-12 gap-12">
+    <div class="lg:col-span-5">
+      <div class="text-[11px] tracking-[0.28em] uppercase font-semibold text-rose flex items-center gap-3"><span class="w-8 h-px bg-rose/60"></span> Book Appointment</div>
+      <h2 class="mt-6 font-display text-4xl md:text-5xl lg:text-6xl font-light leading-[1.05] text-charcoal">Reserve your <em class="italic text-rose">date</em>.</h2>
+      <p class="mt-6 text-charcoal/70 leading-relaxed max-w-md">Share a few details and we'll continue on WhatsApp — the fastest way to confirm your slot with the artist directly.</p>
+
+      <div class="mt-10 space-y-6">
+        <div class="flex items-start gap-4"><div class="w-10 h-10 border border-borderWarm flex items-center justify-center shrink-0 text-rose">📅</div><div><div class="font-medium text-charcoal">Peak season</div><div class="text-sm text-charcoal/60">Book 4–6 months ahead for Nov–Feb dates.</div></div></div>
+        <div class="flex items-start gap-4"><div class="w-10 h-10 border border-borderWarm flex items-center justify-center shrink-0 text-rose">✦</div><div><div class="font-medium text-charcoal">Trial session</div><div class="text-sm text-charcoal/60">Included with every bridal package.</div></div></div>
+        <div class="flex items-start gap-4"><div class="w-10 h-10 border border-borderWarm flex items-center justify-center shrink-0 text-rose">📍</div><div><div class="font-medium text-charcoal">Studio or on-location</div><div class="text-sm text-charcoal/60">Coimbatore & across South India.</div></div></div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-7">
+      <form id="booking-form" class="bg-ivory border border-borderWarm p-8 md:p-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-8">
+          <div>
+            <label class="text-[10px] tracking-[0.24em] uppercase text-rose">Your Name *</label>
+            <input id="b-name" type="text" placeholder="Enter your full name" class="w-full bg-transparent border-b border-borderWarm focus:border-rose rounded-none px-0 py-3 text-charcoal placeholder:text-charcoal/40 focus:outline-none text-base transition-colors" />
+          </div>
+          <div>
+            <label class="text-[10px] tracking-[0.24em] uppercase text-rose">Phone / WhatsApp *</label>
+            <input id="b-phone" type="tel" placeholder="10-digit mobile number" class="w-full bg-transparent border-b border-borderWarm focus:border-rose rounded-none px-0 py-3 text-charcoal placeholder:text-charcoal/40 focus:outline-none text-base transition-colors" />
+          </div>
+          <div>
+            <label class="text-[10px] tracking-[0.24em] uppercase text-rose">Service</label>
+            <select id="b-service" class="w-full bg-transparent border-b border-borderWarm focus:border-rose rounded-none px-0 py-3 text-charcoal focus:outline-none text-base transition-colors appearance-none cursor-pointer"></select>
+          </div>
+          <div>
+            <label class="text-[10px] tracking-[0.24em] uppercase text-rose">Preferred Date *</label>
+            <input id="b-date" type="date" class="w-full bg-transparent border-b border-borderWarm focus:border-rose rounded-none px-0 py-3 text-charcoal focus:outline-none text-base transition-colors cursor-pointer" />
+          </div>
+          <div>
+            <label class="text-[10px] tracking-[0.24em] uppercase text-rose">Preferred Time *</label>
+            <select id="b-time" class="w-full bg-transparent border-b border-borderWarm focus:border-rose rounded-none px-0 py-3 text-charcoal focus:outline-none text-base transition-colors appearance-none cursor-pointer">
+              <option value="">Select a time slot</option>
+              <option>08:00 AM</option><option>09:00 AM</option><option>10:00 AM</option><option>11:00 AM</option>
+              <option>12:00 PM</option><option>01:00 PM</option><option>02:00 PM</option><option>03:00 PM</option>
+              <option>04:00 PM</option><option>05:00 PM</option><option>06:00 PM</option>
+            </select>
+          </div>
+          <div class="md:col-span-2">
+            <label class="text-[10px] tracking-[0.24em] uppercase text-rose">Additional Notes</label>
+            <textarea id="b-notes" rows="3" placeholder="Ceremonies, venue, references, timings..." class="w-full bg-transparent border-b border-borderWarm focus:border-rose rounded-none px-0 py-3 text-charcoal placeholder:text-charcoal/40 focus:outline-none text-base transition-colors resize-none"></textarea>
+          </div>
+        </div>
+
+        <div class="mt-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pt-8 border-t border-borderWarm">
+          <p class="text-xs text-charcoal/60 max-w-sm">On submit, we'll open WhatsApp with your details pre-filled to <span class="font-medium text-charcoal">+91 95677 60606</span> for instant confirmation.</p>
+          <button type="submit" class="bg-rose text-white hover:bg-roseDark px-8 py-4 text-[12px] tracking-[0.24em] uppercase font-medium transition-colors flex items-center gap-3 whitespace-nowrap">
+            Send via WhatsApp 💬
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="relative py-24 md:py-32 bg-blush/40 border-t border-borderWarm">
+  <div class="mx-auto max-w-7xl px-6 md:px-10 lg:px-16">
+    <div class="max-w-3xl">
+      <div class="text-[11px] tracking-[0.28em] uppercase font-semibold text-rose flex items-center gap-3"><span class="w-8 h-px bg-rose/60"></span> Get in touch</div>
+      <h2 class="mt-6 font-display text-4xl sm:text-5xl md:text-6xl tracking-tight font-light text-charcoal leading-[1.05]">Let's <em class="italic text-rose">talk</em> about your day.</h2>
+      <p class="mt-6 text-base md:text-lg text-charcoal/70 leading-relaxed max-w-2xl">Reach out on WhatsApp for the fastest reply, or call us during studio hours.</p>
+    </div>
+
+    <div class="mt-16 grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-4 grid grid-cols-1 gap-4">
+        <a href="tel:+919567760606" class="group bg-ivory border border-borderWarm p-6 flex items-start gap-4 hover:bg-rose hover:text-ivory transition-colors">
+          <div class="w-12 h-12 border border-current flex items-center justify-center shrink-0">📞</div>
+          <div><div class="text-[10px] tracking-[0.24em] uppercase opacity-70">Call</div><div class="font-display text-xl mt-1">+91 95677 60606</div><div class="text-sm opacity-70 mt-1">Mon–Sun · 9 AM to 8 PM</div></div>
+        </a>
+        <a id="contact-whatsapp" href="#" target="_blank" rel="noreferrer" class="group bg-ivory border border-borderWarm p-6 flex items-start gap-4 hover:bg-rose hover:text-ivory transition-colors">
+          <div class="w-12 h-12 border border-current flex items-center justify-center shrink-0">💬</div>
+          <div><div class="text-[10px] tracking-[0.24em] uppercase opacity-70">WhatsApp</div><div class="font-display text-xl mt-1">Chat with us</div><div class="text-sm opacity-70 mt-1">Instant replies · Fastest</div></div>
+        </a>
+        <a href="https://instagram.com/melen_makeover" target="_blank" rel="noreferrer" class="group bg-ivory border border-borderWarm p-6 flex items-start gap-4 hover:bg-rose hover:text-ivory transition-colors">
+          <div class="w-12 h-12 border border-current flex items-center justify-center shrink-0">📷</div>
+          <div><div class="text-[10px] tracking-[0.24em] uppercase opacity-70">Instagram</div><div class="font-display text-xl mt-1">@melen_makeover</div><div class="text-sm opacity-70 mt-1">Follow for weekly work</div></div>
+        </a>
+        <a href="https://www.youtube.com/@melenforwomen4687" target="_blank" rel="noreferrer" class="group bg-ivory border border-borderWarm p-6 flex items-start gap-4 hover:bg-rose hover:text-ivory transition-colors">
+          <div class="w-12 h-12 border border-current flex items-center justify-center shrink-0">▶</div>
+          <div><div class="text-[10px] tracking-[0.24em] uppercase opacity-70">YouTube</div><div class="font-display text-xl mt-1">Watch our reels</div><div class="text-sm opacity-70 mt-1">Behind the veil</div></div>
+        </a>
+      </div>
+
+      <div class="lg:col-span-8 relative min-h-[400px] border border-borderWarm overflow-hidden">
+        <iframe title="Melen Makeover Coimbatore Map" src="https://www.google.com/maps?q=Coimbatore,+Tamil+Nadu&output=embed" class="w-full h-full absolute inset-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-charcoal text-ivory py-16 md:py-20">
+  <div class="mx-auto max-w-7xl px-6 md:px-10 lg:px-16">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+      <div class="md:col-span-5">
+        <div class="flex items-baseline gap-2"><span class="font-display text-3xl">Melen</span><span class="font-display italic text-rose text-2xl">Makeover</span></div>
+        <p class="mt-4 text-ivory/60 max-w-sm leading-relaxed">Bridal makeup artistry rooted in Coimbatore. Studio appointments, destination weddings, and pan-India travel — since 2018.</p>
+      </div>
+      <div class="md:col-span-3">
+        <div class="text-[10px] tracking-[0.28em] uppercase text-gold">Contact</div>
+        <ul class="mt-4 space-y-2 text-ivory/70">
+          <li class="flex items-center gap-2">📞 +91 95677 60606</li>
+          <li class="flex items-center gap-2">✉ hello@melenmakeover.in</li>
+          <li class="flex items-center gap-2">📍 Coimbatore, Tamil Nadu</li>
+        </ul>
+      </div>
+      <div class="md:col-span-4">
+        <div class="text-[10px] tracking-[0.28em] uppercase text-gold">Follow</div>
+        <div class="mt-4 flex flex-col gap-2 text-ivory/70">
+          <a href="https://instagram.com/melen_makeover" target="_blank" rel="noreferrer" class="hover:text-rose flex items-center gap-2">📷 @melen_makeover</a>
+          <a href="https://www.youtube.com/@melenforwomen4687" target="_blank" rel="noreferrer" class="hover:text-rose flex items-center gap-2">▶ YouTube</a>
+          <a id="footer-whatsapp" href="#" target="_blank" rel="noreferrer" class="hover:text-rose flex items-center gap-2">💬 WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-14 pt-8 border-t border-ivory/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs text-ivory/50">
+      <div id="footer-year"></div>
+      <div class="tracking-widest uppercase">Bridal Makeup Artist · Coimbatore</div>
+    </div>
+  </div>
+</footer>
+
+<a id="whatsapp-float" href="#" target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-40 w-14 h-14 md:w-16 md:h-16 rounded-full bg-[#25D366] text-white shadow-xl shadow-[#25D366]/30 flex items-center justify-center hover:scale-110 transition-transform text-2xl">
+  💬
+</a>
+
+<div id="toast" class="fixed top-6 left-1/2 -translate-x-1/2 z-[60] hidden bg-charcoal text-ivory px-6 py-3 text-sm shadow-lg"></div>
+
+<script>
+const PHONE_RAW = "919567760606";
+const waUrl = (msg) => `https://wa.me/${PHONE_RAW}?text=${encodeURIComponent(msg)}`;
+
+const SERVICES = [
+  { name: "Bridal Makeup", note: "Signature bridal artistry, long-wear finish", num: "01" },
+  { name: "Reception Makeup", note: "Softly glamorous, camera-ready glow", num: "02" },
+  { name: "Engagement Makeup", note: "Fresh, radiant & minimal luxe", num: "03" },
+  { name: "Party Makeup", note: "Statement looks for every celebration", num: "04" },
+  { name: "HD Makeup", note: "Flawless finish for high-definition photography", num: "05" },
+  { name: "Airbrush Makeup", note: "Weightless coverage, second-skin feel", num: "06" },
+  { name: "Saree Draping", note: "Bespoke drapes in every regional style", num: "07" },
+  { name: "Hairstyling", note: "Bridal buns, braids & couture updos", num: "08" },
+  { name: "Rental Jewellery", note: "Curated temple, kundan & polki pieces", num: "09" },
+];
+
+const PRICING = [
+  { title: "Bridal Package", price: "₹ On Request", tag: "Signature", highlight: true,
+    features: ["Muhurtham + Reception looks", "HD / Airbrush finish", "Bridal hairstyling & drape", "Trial session included", "Complimentary touch-up kit"] },
+  { title: "Party Makeup", price: "Starts ₹ 4,500", tag: "Everyday Luxe",
+    features: ["Full face HD makeup", "Blow-dry or soft curls", "Saree / gown draping", "60–90 min appointment", "Studio or on-location"] },
+  { title: "Travel & Outstation", price: "Customised", tag: "On-Location",
+    features: ["Coimbatore metro — complimentary", "Outstation — travel + stay", "Destination weddings available", "Advance booking recommended", "Custom quote on WhatsApp"] },
+];
+
+const REVIEWS = [
+  { name: "Priya R.", role: "Muhurtham Bride", quote: "Melen made me feel like the most beautiful version of myself. The airbrush finish held up all through the humid ceremony — pure magic." },
+  { name: "Divya S.", role: "Reception Bride", quote: "Every detail — from the drape to the hair jewellery — was thought through. My family still talks about the look." },
+  { name: "Anitha K.", role: "Engagement", quote: "Warm, patient, and unbelievably talented. She listens and truly customises the look. Studio was calm and beautiful." },
+  { name: "Meera V.", role: "Destination Bride", quote: "Melen travelled with us to Kerala and delivered three completely different looks over the weekend. Effortless." },
+];
+
+document.getElementById("hero-whatsapp").href = waUrl("Hi Melen, I'd like to know more about your bridal packages.");
+document.getElementById("contact-whatsapp").href = waUrl("Hi Melen, I'd like to know more about your services.");
+document.getElementById("footer-whatsapp").href = waUrl("Hi Melen");
+document.getElementById("whatsapp-float").href = waUrl("Hi Melen, I'd like to enquire about your services.");
+document.getElementById("footer-year").textContent = `© ${new Date().getFullYear()} Melen Makeover. All rights reserved.`;
+
+function scrollToId(id) {
+  const el = document.getElementById(id);
+  if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+document.querySelectorAll(".nav-link").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    scrollToId(btn.dataset.nav);
+    document.getElementById("mobile-menu").classList.add("hidden");
+  });
+});
+document.getElementById("mobile-menu-toggle").addEventListener("click", () => {
+  document.getElementById("mobile-menu").classList.toggle("hidden");
+});
+
+const servicesGrid = document.getElementById("services-grid");
+SERVICES.forEach((s, i) => {
+  const borderR = (i % 3 !== 2) ? "md:border-r" : "";
+  const borderB = (i < SERVICES.length - 3) ? "md:border-b" : "";
+  const div = document.createElement("div");
+  div.className = `group relative bg-ivory p-8 md:p-10 border-borderWarm transition-all hover:bg-rose hover:text-ivory ${borderR} ${borderB} border-b last:border-b-0`;
+  div.innerHTML = `
+    <div class="flex items-start justify-between mb-8">
+      <span class="font-display italic text-lg text-rose group-hover:text-ivory">— ${s.num}</span>
+      <span class="text-charcoal/30 group-hover:text-ivory group-hover:rotate-45 transition-all inline-block">↗</span>
+    </div>
+    <h3 class="font-display text-3xl leading-tight text-charcoal group-hover:text-ivory">${s.name}</h3>
+    <p class="mt-3 text-sm text-charcoal/60 group-hover:text-ivory/80 leading-relaxed">${s.note}</p>`;
+  servicesGrid.appendChild(div);
+});
+
+const pricingGrid = document.getElementById("pricing-grid");
+PRICING.forEach((p) => {
+  const div = document.createElement("div");
+  div.className = `p-10 flex flex-col relative ${p.highlight ? "bg-ivory text-charcoal" : "bg-charcoal border border-ivory/15 text-ivory"}`;
+  div.innerHTML = `
+    <div class="text-[10px] tracking-[0.28em] uppercase mb-6 ${p.highlight ? "text-rose" : "text-gold"}">${p.tag}</div>
+    <h3 class="font-display text-3xl md:text-4xl leading-tight">${p.title}</h3>
+    <div class="mt-4 font-display italic text-2xl ${p.highlight ? "text-rose" : "text-gold"}">${p.price}</div>
+    <ul class="mt-8 space-y-3 flex-1">
+      ${p.features.map(f => `<li class="flex items-start gap-3 text-sm ${p.highlight ? "text-charcoal/80" : "text-ivory/75"}"><span class="${p.highlight ? "text-rose" : "text-gold"} mt-0.5">›</span><span>${f}</span></li>`).join("")}
+    </ul>
+    <a href="${waUrl(`Hi Melen, I'd like a custom quote for the "${p.title}".`)}" target="_blank" rel="noreferrer" class="mt-10 inline-flex items-center justify-between px-6 py-4 text-[11px] tracking-[0.24em] uppercase font-medium transition-colors ${p.highlight ? "bg-rose text-white hover:bg-roseDark" : "bg-ivory text-charcoal hover:bg-gold hover:text-charcoal"}">
+      Get a custom quote ↗
+    </a>`;
+  pricingGrid.appendChild(div);
+});
+
+const reviewsGrid = document.getElementById("reviews-grid");
+REVIEWS.forEach((r) => {
+  const fig = document.createElement("figure");
+  fig.className = "bg-blush/50 border border-borderWarm p-8 md:p-10 flex flex-col";
+  fig.innerHTML = `
+    <div class="flex items-center gap-1 text-gold">★★★★★</div>
+    <blockquote class="mt-6 font-display text-xl md:text-2xl leading-relaxed text-charcoal">&ldquo;${r.quote}&rdquo;</blockquote>
+    <figcaption class="mt-8 pt-6 border-t border-borderWarm">
+      <div class="font-medium text-charcoal">${r.name}</div>
+      <div class="text-xs tracking-widest uppercase text-charcoal/50 mt-1">${r.role}</div>
+    </figcaption>`;
+  reviewsGrid.appendChild(fig);
+});
+
+const bService = document.getElementById("b-service");
+SERVICES.forEach((s) => {
+  const opt = document.createElement("option");
+  opt.value = s.name; opt.textContent = s.name;
+  bService.appendChild(opt);
+});
+document.getElementById("b-date").min = new Date().toISOString().split("T")[0];
+
+function showToast(msg, isError) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.style.background = isError ? "#B85C66" : "#2A1B18";
+  t.classList.remove("hidden");
+  setTimeout(() => t.classList.add("hidden"), 3000);
+}
+
+document.getElementById("booking-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const name = document.getElementById("b-name").value.trim();
+  const phone = document.getElementById("b-phone").value.trim();
+  const service = document.getElementById("b-service").value;
+  const date = document.getElementById("b-date").value;
+  const time = document.getElementById("b-time").value;
+  const notes = document.getElementById("b-notes").value.trim();
+
+  if (!name || !phone || !date || !time) {
+    showToast("Please fill in your name, phone, date & time.", true);
+    return;
+  }
+  const phoneClean = phone.replace(/[^\d]/g, "");
+  if (phoneClean.length < 10) {
+    showToast("Please enter a valid 10-digit phone number.", true);
+    return;
+  }
+
+  const message = `Hello Melen Makeover! I'd like to book an appointment.
+
+• Name: ${name}
+• Phone: ${phone}
+• Service: ${service}
+• Preferred Date: ${date}
+• Preferred Time: ${time}
+${notes ? `• Notes: ${notes}` : ""}
+
+Please confirm availability. Thank you!`;
+
+  window.open(waUrl(message), "_blank");
+  showToast("Opening WhatsApp — your details are pre-filled.", false);
+});
+
+</script>
+
+</body>
+</html>
